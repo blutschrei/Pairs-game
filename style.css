@@ -1,0 +1,38 @@
+h1{
+    margin-top: 100px;
+}
+body{
+    font-family: 'Bebas Neue', sans-serif;
+    font-family: 'Roboto', sans-serif;
+    color:white;
+    text-align: center;
+    background-color:black;
+    margin-top: 100px;
+}
+#parent_div {
+    margin-top:100px;
+}
+
+.color_boxes:hover{
+    cursor: pointer;
+}
+#restart_button{
+    font-size:20px;
+    font-weight: 600;
+    width: 120px;
+    height: 45px;
+    background-color: white;
+    border-radius: 5px 5px 5px 5px;
+}
+#restart_button:hover{
+    background-color:#b3ffff;
+    cursor:pointer;
+}
+.color_boxes{
+    width: 200px;
+    height: 200px;
+    display:inline-grid;
+    flex-wrap: wrap;
+    margin: 7px;
+    border-radius: 20px 20px 20px 20px;
+}
